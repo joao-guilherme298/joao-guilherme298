@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá, eu sou João Guilherme 👋
 
-<!--
-**joao-guilherme298/joao-guilherme298** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do Bacharelado Interdisciplinar em Ciência e Tecnologia na UFABC
 
-Here are some ideas to get you started:
+💻 Tenho interesse em Inteligência Artificial, Engenharia de Software, Desenvolvimento Open Source e Análise de Dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌎 Contribuidor de projetos de software livre.
+
+🇬🇧 Certificação Cambridge English B2.
+
+🏅 Medalha de Ouro na Olimpíada de Matemática dos Institutos Federais.
+
+🏅 Medalha de Prata na Olimpíada Nacional de Ciências.
+
+## Atualmente
+
+- Desenvolvendo projetos práticos de software
+- Contribuindo para projetos open source
+- Aprimorando conhecimentos em Python, Linux e Git
+- Estudando Inteligência Artificial, Redes de Computadores e Engenharia de Software
+
+## Projetos em Destaque
+
+🔍 **Sistema OCR**
+- Extração automática de texto a partir de imagens.
+
+🚗 **Sensor de Estacionamento**
+- Sistema embarcado para detecção de obstáculos e auxílio em manobras.
+
+🌎 **Contribuições Open Source**
+- Participação em projetos colaborativos utilizando Git, GitHub e ambientes Linux.
+
+## Tecnologias
+
+Python • Git • GitHub • Linux • HTML • CSS • SQL
